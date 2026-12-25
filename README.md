@@ -1,2 +1,37 @@
-# customer-support-demo
-Small customer support API used to try the dev-digest-ai-marketplace plugins
+# Customer support demo
+
+A small support-ticket API in TypeScript, used as a demo project. All names, addresses and
+tickets in it are invented. Tickets are kept in memory and are gone when the server stops.
+
+## Run
+
+Needs Node 22.18 or newer.
+
+```sh
+npm ci
+npm start
+```
+
+| Route | What it does |
+|---|---|
+| `GET /tickets` | List tickets; `?status=open` or `?status=closed` filters them |
+| `GET /tickets/:id` | Read one ticket |
+| `POST /tickets` | Create a ticket: `subject`, `description`, `requesterEmail`, optional `priority` (`low`, `normal`, `high`) |
+| `POST /tickets/:id/close` | Close an open ticket |
+
+```sh
+curl -X POST http://127.0.0.1:3000/tickets \
+  -H 'content-type: application/json' \
+  -d '{"subject":"Invoice is missing","description":"I cannot find it.","requesterEmail":"sam@example.com"}'
+```
+
+## Check
+
+```sh
+npm run typecheck
+npm test
+```
+
+## License
+
+[MIT](LICENSE)
