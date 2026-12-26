@@ -5,6 +5,10 @@ export const listQuerySchema = z.strictObject({
   status: z.enum(TICKET_STATUSES).optional(),
 });
 
+export const statsQuerySchema = z.strictObject({
+  priority: z.enum(TICKET_PRIORITIES).optional(),
+});
+
 export const ticketParamsSchema = z.strictObject({
   id: z.string().regex(/^T-\d+$/, 'Expected an id such as T-1'),
 });
