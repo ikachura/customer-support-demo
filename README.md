@@ -15,6 +15,7 @@ npm start
 | Route | What it does |
 |---|---|
 | `GET /tickets` | List tickets; `?status=open` or `?status=closed` filters them |
+| `GET /tickets/stats` | Ticket counts and average minutes to close; `?priority=low`, `normal` or `high` limits them to one priority |
 | `GET /tickets/:id` | Read one ticket |
 | `POST /tickets` | Create a ticket: `subject`, `description`, `requesterEmail`, optional `priority` (`low`, `normal`, `high`) |
 | `POST /tickets/:id/close` | Close an open ticket |

@@ -1,4 +1,4 @@
-# Spec: Ticket statistics | Spec ID: SPEC-01 | Status: approved
+# Spec: Ticket statistics | Spec ID: SPEC-01 | Status: implemented
 Supersedes: —
 
 ## Problem and why
